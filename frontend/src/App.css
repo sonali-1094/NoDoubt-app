@@ -1,0 +1,34 @@
+.app { min-height:100vh; display:flex; flex-direction:column; }
+
+/* HEADER */
+.header { background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+.header-inner { max-width:1200px; margin:0 auto; padding:0 24px; height:64px; display:flex; align-items:center; justify-content:space-between; }
+.logo { display:flex; align-items:center; gap:10px; font-size:1.25rem; font-weight:800; letter-spacing:-0.02em; }
+.logo-icon { font-size:1.5rem; }
+.accent { color:var(--primary); }
+
+.ws-pill { display:flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:600; padding:5px 12px; border-radius:999px; background:#f8fafc; color:var(--text-muted); border:1px solid var(--border); }
+.ws-dot { width:7px; height:7px; border-radius:50%; background:#94a3b8; }
+.ws-connected { background:#f0fdf4; color:#16a34a; border-color:#bbf7d0; }
+.ws-connected .ws-dot { background:#22c55e; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+.ws-error { background:#fef2f2; color:#dc2626; border-color:#fecaca; }
+.ws-error .ws-dot { background:#ef4444; }
+
+/* MAIN */
+.main { flex:1; max-width:1200px; margin:0 auto; width:100%; padding:48px 24px 80px; }
+
+/* HERO */
+.hero { text-align:center; margin-bottom:48px; }
+.hero-title { font-size:clamp(2rem,5vw,3rem); font-weight:800; letter-spacing:-0.03em; line-height:1.1; background:linear-gradient(135deg,#4f46e5,#7c3aed); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:10px; }
+.hero-sub { color:var(--text-muted); font-size:0.95rem; margin-bottom:32px; }
+
+/* GRID */
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:20px; }
+
+/* STATES */
+.center-state { text-align:center; padding:80px 24px; color:var(--text-muted); display:flex; flex-direction:column; align-items:center; gap:14px; }
+.center-state.err { color:#dc2626; }
+.big-emoji { font-size:2.5rem; }
+.spinner { width:40px; height:40px; border:3px solid var(--primary-light); border-top-color:var(--primary); border-radius:50%; animation:spin .7s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
